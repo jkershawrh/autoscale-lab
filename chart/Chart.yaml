@@ -1,0 +1,18 @@
+apiVersion: v2
+name: autoscale-lab
+description: Autoscale Lab — Compose autoscale-hpa semantic-routing into a governed autoscale pipeline on OpenShift.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+maintainers:
+  - name: praxis-lab factory
+    url: https://github.com/jkershawrh/praxis-lab
+keywords: [autoscale, openshift-ai, quickstart]
+dependencies:
+  - name: autoscale-hpa
+    version: 0.1.0
+    repository: file://../autoscale-hpa-quickstart/chart
+  - name: semantic-routing
+    version: 0.1.0
+    repository: file://../semantic-routing-quickstart/chart
+
