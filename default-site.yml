@@ -1,0 +1,7 @@
+site:
+  title: Autoscale Lab
+content:
+  sources:
+  - url: .
+    branches: main
+    start_path: content
